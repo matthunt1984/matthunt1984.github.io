@@ -1,0 +1,15 @@
+_id: 55b667b0-0457-11f2-986b-51a1111bba64
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+url: 'https://videoenhancer.app'
+message: >-
+  Provisioning the S3 backup bucket with Terraform after organizing 100GB /
+  4,500 home photos and videos is a clean escape from shifting Google Photos and
+  Dropbox tiers. One gotcha worth flagging before moving older 10-year family
+  video folders into cold S3 storage is verifying via `ffprobe` that cloud
+  exports didn't substitute `360p/720p` web-preview transcodes for the original
+  camera-roll `.MP4`/`.MOV` streams. (Disclosure: I work on VideoEnhancer — we
+  put together an [old phone & family video restoration
+  guide](https://videoenhancer.app/blog/restore-old-phone-family-videos-online)
+  for archives where only compressed cloud copies survived).
+date: '2026-12-30T13:45:55.113Z'
